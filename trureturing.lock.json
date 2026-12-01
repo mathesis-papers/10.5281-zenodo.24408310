@@ -2,8 +2,8 @@
   "schema": "trureturing-books.lock.v1",
   "repo": "the-omega-institute/trureturing",
   "branch": "dev",
-  "commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
-  "pinned_at": "2026-11-08T12:32:04Z",
+  "commit": "d4be8f5740cd3d11db5b1d00c33442d0cfdbd1b3",
+  "pinned_at": "2026-12-01T07:04:18Z",
   "declarations": {
     "D5/S1/Recurrence/Algebraic/HannaA181070Integrality.result": {
       "module": "D5/S1/Recurrence/Algebraic/HannaA181070Integrality",
@@ -17,7 +17,7 @@
       "module": "D5/S1/Recurrence/Algebraic/HannaA181074Integrality",
       "name": "D5.S1.Recurrence.Algebraic.HannaA181074Integrality.result",
       "kind": "theorem",
-      "statement_id": "sha256:30c44c73ea8e80d7b0929f3f5cbf273e15a602fd590c2636632f5fccaee7bc48",
+      "statement_id": "sha256:2b21b76404956ac0adf042d9a57d5dbb694e34788d693d1114b861b9b958a889",
       "line": 104,
       "signature": "theorem result : claim"
     },
