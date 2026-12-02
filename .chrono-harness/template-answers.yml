@@ -77,7 +77,7 @@ native_check_keep_seconds: 0
 project_guide: ''
 publisher_workflow: Release
 release_plan: {}
-repository: "mathesis-papers/10.5281-zenodo.24408310"
+repository: "mathesis-papers/10.5281-zenodo.24408310-proving-hanna-s-conjecture-in-oeis-a181074-comments-2-october-2010"
 required_check: Check
 roadmap_actions_lock: false
 strict_host_adapters: {}
